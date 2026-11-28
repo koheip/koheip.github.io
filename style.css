@@ -99,7 +99,7 @@ h2 small{font:400 13px var(--mono);letter-spacing:.3em;color:var(--muted);margin
 .card:hover{border-color:var(--vermilion);transform:translateY(-4px);box-shadow:0 24px 50px -24px var(--glow)}
 .card:hover::before{opacity:1}
 .card .idx{font:500 11px var(--mono);color:var(--muted);letter-spacing:.2em;display:flex;justify-content:space-between;align-items:center}
-.badge{font:600 10px var(--mono);letter-spacing:.12em;padding:3px 10px;border-radius:999px;border:1px solid var(--vermilion);color:var(--vermilion-2)}
+.badge{font:600 10px var(--mono);letter-spacing:.12em;padding:3px 10px;border-radius:999px;border:1px solid var(--vermilion);color:var(--vermilion-2);white-space:nowrap}
 .badge.wip{border-color:var(--gold);color:var(--gold)}
 .card h3{font-family:var(--serif);font-size:26px;margin:14px 0 2px;letter-spacing:.04em}
 .card .sub{font:12px var(--mono);color:var(--muted);margin-bottom:14px;letter-spacing:.04em}
@@ -112,6 +112,10 @@ h2 small{font:400 13px var(--mono);letter-spacing:.3em;color:var(--muted);margin
 .links a{color:var(--vermilion-2);position:relative;padding-bottom:1px;border-bottom:1px solid transparent;transition:.2s}
 .links a:hover{border-color:var(--vermilion-2)}
 .links a::after{content:" ↗";font-weight:400}
+.card-shot{display:block;margin:4px 0 20px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg-2)}
+.card-shot img{display:block;width:100%;height:auto;vertical-align:middle}
+.card-shot:hover{border-color:var(--vermilion)}
+.hero-card .card-shot{margin-top:6px}
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -152,5 +156,7 @@ footer .t{font-size:22px;display:block;margin-bottom:8px}
   nav ul{display:none}
   section{padding:80px 0}
   .scroll{display:none}
+  .card .idx{flex-wrap:wrap;gap:8px}
 }
+
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.torii path,.torii rect{stroke-dashoffset:0;fill:none}}

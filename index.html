@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <div id="progress"></div>
@@ -62,13 +62,13 @@
   <div class="about">
     <div class="rv">
       <p data-ja="<strong>松延 弘平</strong>です。山口県に住みながら、オンライン通信制のZEN大学で知能情報を学んでいます。" data-en="I'm <strong>Kohei Matsunobe</strong>. I live in Yamaguchi, Japan, and study intelligent informatics at ZEN University, a fully online university."><strong>松延 弘平</strong>です。山口県に住みながら、オンライン通信制のZEN大学で知能情報を学んでいます。</p>
-      <p data-ja="機械学習・深層学習の授業で学んだことを、実際に動くものにして確かめるのが好きです。PyTorchで日本語の小さなGPTをゼロから実装したり、App Storeで公開するiOSアプリや、Webアプリをつくったりしています。" data-en="I like to test what I learn in machine-learning and deep-learning courses by turning it into something that actually runs: a small Japanese GPT written from scratch in PyTorch, an iOS app on the App Store, and web apps.">機械学習・深層学習の授業で学んだことを、実際に動くものにして確かめるのが好きです。PyTorchで日本語の小さなGPTをゼロから実装したり、App Storeで公開するiOSアプリや、Webアプリをつくったりしています。</p>
+      <p data-ja="機械学習・深層学習の授業で学んだことを、実際に動くものにして確かめるのが好きです。PyTorchで日本語の小さなGPTをゼロから実装したり、App Storeで公開するiOSアプリ、会話の途中で返答案を出すWebアプリをつくったりしています。" data-en="I like to test what I learn in machine-learning and deep-learning courses by turning it into something that actually runs: a small Japanese GPT written from scratch in PyTorch, an iOS app on the App Store, and a web app that suggests replies in the middle of a conversation.">機械学習・深層学習の授業で学んだことを、実際に動くものにして確かめるのが好きです。PyTorchで日本語の小さなGPTをゼロから実装したり、App Storeで公開するiOSアプリ、会話の途中で返答案を出すWebアプリをつくったりしています。</p>
       <p data-ja="作ったソフトウェアには、神道にちなんだ名前をつけています。<strong>カミ</strong>めぐ、<strong>ヒフミ</strong>、<strong>コトシロ</strong>…。名前に意味があると、愛着を持って育てられます。" data-en="I give my software names drawn from Shinto — <strong>Kami</strong>-megu, <strong>Hifumi</strong>, <strong>Kotoshiro</strong>… A name with meaning makes a project easier to care for.">作ったソフトウェアには、神道にちなんだ名前をつけています。<strong>カミ</strong>めぐ、<strong>ヒフミ</strong>、<strong>コトシロ</strong>…。名前に意味があると、愛着を持って育てられます。</p>
     </div>
     <dl class="facts glass rv d1">
       <div class="fact"><dt data-ja="学び" data-en="Study">学び</dt><dd data-ja="ZEN大学 知能情報 2年（2025年入学）" data-en="ZEN University — Intelligent Informatics, 2nd year (enrolled 2025)">ZEN大学 知能情報 2年（2025年入学）</dd></div>
       <div class="fact"><dt data-ja="拠点" data-en="Base">拠点</dt><dd data-ja="山口県（日本）" data-en="Yamaguchi, Japan">山口県（日本）</dd></div>
-      <div class="fact"><dt data-ja="働き方" data-en="Work style">働き方</dt><dd data-ja="オンライン学習のため、リモート勤務・海外・移住にも対応できます" data-en="Studying online, so I'm open to remote work, working abroad, and relocation">オンライン学習のため、リモート勤務・海外・移住にも対応できます</dd></div>
+      <div class="fact"><dt data-ja="働き方" data-en="Work style">働き方</dt><dd data-ja="日本国内・海外問わず、どこでも・いつでも・何時間でも働けます！勤務形態も問いません（リモート・出社・転勤・インターン・業務委託・正社員など）。オンライン大学のため時間と場所の制約がありません。" data-en="Available anywhere in Japan or worldwide — any time, any hours, any work style (remote, on-site, relocation, internship, contract, or full-time). Studying online, so there are no constraints on time or place.">日本国内・海外問わず、どこでも・いつでも・何時間でも働けます！勤務形態も問いません（リモート・出社・転勤・インターン・業務委託・正社員など）。オンライン大学のため時間と場所の制約がありません。</dd></div>
       <div class="fact"><dt data-ja="活動" data-en="Activity">活動</dt><dd data-ja="Kaggle に参加／個人開発をGitHubとHugging Faceで公開" data-en="Participating in Kaggle · Publishing personal projects on GitHub and Hugging Face">Kaggle に参加／個人開発をGitHubとHugging Faceで公開</dd></div>
     </dl>
   </div>
@@ -79,7 +79,19 @@
   <div class="projects">
 
     <article class="card glass hero-card rv">
-      <div class="idx"><span>01 / MACHINE LEARNING</span><span class="badge" data-ja="公開中" data-en="PUBLISHED">公開中</span></div>
+      <div class="idx"><span>01 / CONVERSATION</span><span class="badge wip" data-ja="Web公開 · TestFlight" data-en="WEB LIVE · TESTFLIGHT">Web公開 · TestFlight</span></div>
+      <h3>カンペ</h3>
+      <div class="sub" data-ja="会話の途中で、次の一言の返答案を出すアシスト" data-en="A conversation assistant that suggests your next reply">会話の途中で、次の一言の返答案を出すアシスト</div>
+      <p data-ja="会話をその場で文字にし、Gemini が返答案を3つ出すWebアプリです。対面でもWeb会議でも使え、話の流れに合わせて要約を更新し、終わったら要点と宿題をまとめます。Web版は公開中。iOS版は開発中（TestFlight）です。" data-en="A Gemini-based web app that transcribes a conversation as it happens and suggests three reply options. It works in person or on a video call, updates a running summary, and wraps up with key points and follow-ups. The web app is live; the iOS app is in development (TestFlight).">会話をその場で文字にし、Gemini が返答案を3つ出すWebアプリです。対面でもWeb会議でも使え、話の流れに合わせて要約を更新し、終わったら要点と宿題をまとめます。Web版は公開中。iOS版は開発中（TestFlight）です。</p>
+      <a class="card-shot" href="https://dskkpufugmlal.cloudfront.net" target="_blank" rel="noopener">
+        <img src="img/kanpe-live-desktop.png" width="1400" height="900" alt="カンペのWeb画面。会話、返答案、使い方の案内が表示されている。">
+      </a>
+      <div class="chips"><span class="chip">Gemini</span><span class="chip">Web</span><span class="chip">iOS</span><span class="chip">AWS CloudFront</span></div>
+      <div class="links"><a href="https://dskkpufugmlal.cloudfront.net" target="_blank" rel="noopener" data-ja="Web版を開く" data-en="Open the web app">Web版を開く</a></div>
+    </article>
+
+    <article class="card glass wide rv d1">
+      <div class="idx"><span>02 / MACHINE LEARNING</span><span class="badge" data-ja="公開中" data-en="PUBLISHED">公開中</span></div>
       <h3>mini-gpt-ja</h3>
       <div class="sub" data-ja="ゼロから実装した日本語ミニGPT" data-en="A Japanese mini GPT, built from scratch">ゼロから実装した日本語ミニGPT</div>
       <p data-ja="PyTorchだけで実装した、約90万パラメータの日本語 Decoder-only Transformer。文字単位トークナイザー、Causal Self-Attention、会話チューニングまで自分で書きました。ブラウザ上のデモで会話できます。" data-en="A ~0.9M-parameter Japanese decoder-only Transformer implemented in plain PyTorch — character-level tokenizer, causal self-attention and conversational tuning, all written myself. You can chat with it in the browser demo.">PyTorchだけで実装した、約90万パラメータの日本語 Decoder-only Transformer。文字単位トークナイザー、Causal Self-Attention、会話チューニングまで自分で書きました。ブラウザ上のデモで会話できます。</p>
@@ -87,35 +99,44 @@
       <div class="links"><a href="https://huggingface.co/spaces/koheip/mini-gpt-ja-demo" target="_blank" rel="noopener" data-ja="デモを試す" data-en="Try the demo">デモを試す</a><a href="https://huggingface.co/koheip/mini-gpt-ja" target="_blank" rel="noopener">Model</a><a href="https://github.com/koheip/mini-llm" target="_blank" rel="noopener">GitHub</a></div>
     </article>
 
-    <article class="card glass wide rv d1">
-      <div class="idx"><span>02 / MOBILE</span><span class="badge" data-ja="App Store 公開中" data-en="ON THE APP STORE">App Store 公開中</span></div>
+    <article class="card glass wide rv d2">
+      <div class="idx"><span>03 / MOBILE</span><span class="badge" data-ja="App Store 公開中" data-en="ON THE APP STORE">App Store 公開中</span></div>
       <h3>カミめぐ</h3>
       <div class="sub" data-ja="御朱印帳アプリ（iOS）" data-en="Goshuin (shrine stamp) book app — iOS">御朱印帳アプリ（iOS）</div>
-      <p data-ja="神社の御朱印を記録・見返せるiOSアプリ。v1.1.0 では、API Gateway → Lambda → Gemini の構成で、AIによる神社紹介文を追加しました。" data-en="An iOS app to record and revisit shrine goshuin stamps. v1.1.0 adds AI-generated shrine introductions through API Gateway → Lambda → Gemini.">神社の御朱印を記録・見返せるiOSアプリ。v1.1.0 では、API Gateway → Lambda → Gemini の構成で、AIによる神社紹介文を追加しました。</p>
+      <p data-ja="神社の御朱印を記録・見返せるiOSアプリ。1.1.0 で、おともの神さまが神社を紹介してくれる機能が加わりました。紹介文は API Gateway → Lambda → Gemini の構成で生成されます。" data-en="An iOS app to record and revisit shrine goshuin stamps. Version 1.1.0 adds AI shrine introductions from a companion deity, generated through API Gateway → Lambda → Gemini.">神社の御朱印を記録・見返せるiOSアプリ。1.1.0 で、おともの神さまが神社を紹介してくれる機能が加わりました。紹介文は API Gateway → Lambda → Gemini の構成で生成されます。</p>
       <div class="chips"><span class="chip">Expo</span><span class="chip">React Native</span><span class="chip">TypeScript</span><span class="chip">SQLite</span><span class="chip">AWS Lambda</span><span class="chip">Gemini</span></div>
-      <div class="links"><a href="https://apps.apple.com/jp/app/カミめぐ/id6821107881" target="_blank" rel="noopener">App Store</a></div>
+      <div class="links"><a href="https://apps.apple.com/jp/app/id6821107881" target="_blank" rel="noopener">App Store</a></div>
     </article>
 
-    <article class="card glass wide rv d2">
-      <div class="idx"><span>03 / WEB APP</span><span class="badge" data-ja="公開中" data-en="LIVE">公開中</span></div>
+    <article class="card glass wide rv">
+      <div class="idx"><span>04 / SECURITY</span><span class="badge" data-ja="公開中" data-en="OPEN SOURCE">公開中</span></div>
+      <h3>kagi（鍵）</h3>
+      <div class="sub" data-ja="AIエージェント向けのシークレットブローカー" data-en="A secret broker for AI agents">AIエージェント向けのシークレットブローカー</div>
+      <p data-ja="AIエージェントに本物のAPIキーを持たせないためのブローカーです。エージェントは短命なトークンと証明書だけを持ち、本物のキーは通信時にブローカーが注入します。Goの標準ライブラリのみで実装しています。" data-en="A broker that keeps real API keys away from AI agents. The agent holds only a short-lived token and a certificate; the broker injects the real key when talking to the upstream API. Implemented in the Go standard library only.">AIエージェントに本物のAPIキーを持たせないためのブローカーです。エージェントは短命なトークンと証明書だけを持ち、本物のキーは通信時にブローカーが注入します。Goの標準ライブラリのみで実装しています。</p>
+      <div class="chips"><span class="chip">Go</span><span class="chip">mTLS</span><span class="chip">Security</span></div>
+      <div class="links"><a href="https://github.com/koheip/kagi" target="_blank" rel="noopener">GitHub</a></div>
+    </article>
+
+    <article class="card glass wide rv d1">
+      <div class="idx"><span>05 / WEB APP</span><span class="badge" data-ja="公開中" data-en="LIVE">公開中</span></div>
       <h3>ヒフミ</h3>
-      <div class="sub" data-ja="Excel集計レポートの自動化Webアプリ" data-en="Excel aggregation & report automation web app">Excel集計レポートの自動化Webアプリ</div>
+      <div class="sub" data-ja="Excel集計レポートの自動化Webアプリ" data-en="Excel aggregation &amp; report automation web app">Excel集計レポートの自動化Webアプリ</div>
       <p data-ja="Excelの集計とレポート作成を自動化するサーバーサイドのWebアプリ。FastAPIで作り、Renderで公開しています。" data-en="A server-side web app that automates Excel aggregation and report generation. Built with FastAPI and hosted on Render.">Excelの集計とレポート作成を自動化するサーバーサイドのWebアプリ。FastAPIで作り、Renderで公開しています。</p>
       <div class="chips"><span class="chip">FastAPI</span><span class="chip">Python</span><span class="chip">Excel</span><span class="chip">Render</span></div>
       <div class="links"><a href="https://hifumi.onrender.com" target="_blank" rel="noopener">Live</a><a href="https://github.com/koheip/hifumi" target="_blank" rel="noopener">GitHub</a></div>
     </article>
 
     <article class="card glass rv">
-      <div class="idx"><span>04 / RAG</span></div>
+      <div class="idx"><span>06 / RAG</span></div>
       <h3>rag-doc-qa</h3>
-      <div class="sub" data-ja="日本語PDFに質問できるRAGチャット" data-en="Japanese PDF Q&A (RAG)">日本語PDFに質問できるRAGチャット</div>
+      <div class="sub" data-ja="日本語PDFに質問できるRAGチャット" data-en="Japanese PDF Q&amp;A (RAG)">日本語PDFに質問できるRAGチャット</div>
       <p data-ja="multilingual-e5 で埋め込み、FAISS で検索し、Gemini で回答を生成します。" data-en="Embeds with multilingual-e5, retrieves with FAISS, and answers with Gemini.">multilingual-e5 で埋め込み、FAISS で検索し、Gemini で回答を生成します。</p>
       <div class="chips"><span class="chip">Streamlit</span><span class="chip">FAISS</span><span class="chip">Gemini</span></div>
       <div class="links"><a href="https://github.com/koheip/rag-doc-qa" target="_blank" rel="noopener">GitHub</a></div>
     </article>
 
     <article class="card glass rv d1">
-      <div class="idx"><span>05 / EXTENSION</span><span class="badge wip" data-ja="開発中" data-en="IN PROGRESS">開発中</span></div>
+      <div class="idx"><span>07 / EXTENSION</span><span class="badge wip" data-ja="開発中" data-en="IN PROGRESS">開発中</span></div>
       <h3>コトシロ</h3>
       <div class="sub" data-ja="LinkedIn プロフィール翻訳 Chrome拡張" data-en="LinkedIn profile translation — Chrome extension">LinkedIn プロフィール翻訳 Chrome拡張</div>
       <p data-ja="LinkedInのプロフィールを翻訳するChrome拡張機能を開発中です。" data-en="A Chrome extension that translates LinkedIn profiles — currently under development.">LinkedInのプロフィールを翻訳するChrome拡張機能を開発中です。</p>
@@ -123,11 +144,12 @@
     </article>
 
     <article class="card glass rv d2">
-      <div class="idx"><span>06 / COMPETITION</span></div>
+      <div class="idx"><span>08 / COMPETITION</span></div>
       <h3>Kaggle</h3>
-      <div class="sub" data-ja="データ分析コンペに参加" data-en="Data science competitions">データ分析コンペに参加</div>
-      <p data-ja="機械学習の腕試しとして、Kaggleのコンペに参加しています。" data-en="I take part in Kaggle competitions to put my machine-learning skills to the test.">機械学習の腕試しとして、Kaggleのコンペに参加しています。</p>
-      <div class="chips"><span class="chip">Python</span><span class="chip">ML</span></div>
+      <div class="sub" data-ja="Gemma 4 Developer Agent コンペ" data-en="Gemma 4 Developer Agent competition">Gemma 4 Developer Agent コンペ</div>
+      <p data-ja="Google の Gemma 4 Developer Agent コンペに参加しています。コーディングエージェントの設計、pytest で採点する段階的な評価パイプライン、Gemma 4 の QLoRA ファインチューニングなどに取り組んでいます。" data-en="I'm taking part in Google's Gemma 4 Developer Agent competition. The work covers coding-agent design, a staged evaluation pipeline scored with pytest, and QLoRA fine-tuning of Gemma 4.">Google の Gemma 4 Developer Agent コンペに参加しています。コーディングエージェントの設計、pytest で採点する段階的な評価パイプライン、Gemma 4 の QLoRA ファインチューニングなどに取り組んでいます。</p>
+      <div class="chips"><span class="chip">Gemma 4</span><span class="chip">QLoRA</span><span class="chip">Python</span><span class="chip">pytest</span></div>
+      <div class="links"><a href="https://www.kaggle.com/competitions/gemma-4-developer-agent" target="_blank" rel="noopener" data-ja="コンペページ" data-en="Competition page">コンペページ</a></div>
     </article>
 
   </div>
@@ -137,16 +159,16 @@
   <div class="sec-head rv"><div class="sec-no">03</div><h2 data-ja="スキル<small>Skills</small>" data-en="Skills<small>スキル</small>">スキル<small>Skills</small></h2></div>
   <div class="skills">
     <div class="skill glass rv"><h3>Languages</h3><div class="ja" data-ja="言語" data-en="Programming languages">言語</div>
-      <div class="chips"><span class="chip pop">Python</span><span class="chip pop">TypeScript</span><span class="chip pop">JavaScript</span><span class="chip pop">Java</span><span class="chip pop">SQL</span><span class="chip pop">Solidity</span><span class="chip pop">HTML / CSS</span></div></div>
+      <div class="chips"><span class="chip pop">Python</span><span class="chip pop">TypeScript</span><span class="chip pop">JavaScript</span><span class="chip pop">Go</span><span class="chip pop">Java</span><span class="chip pop">SQL</span><span class="chip pop">Solidity</span><span class="chip pop">HTML / CSS</span></div></div>
     <div class="skill glass rv d1"><h3>Frameworks &amp; Cloud</h3><div class="ja" data-ja="開発・クラウド" data-en="Frameworks &amp; cloud">開発・クラウド</div>
-      <div class="chips"><span class="chip pop">React Native</span><span class="chip pop">Expo</span><span class="chip pop">FastAPI</span><span class="chip pop">AWS API Gateway</span><span class="chip pop">AWS Lambda</span><span class="chip pop">SQLite</span></div></div>
+      <div class="chips"><span class="chip pop">React Native</span><span class="chip pop">Expo</span><span class="chip pop">FastAPI</span><span class="chip pop">AWS serverless</span><span class="chip pop">AWS API Gateway</span><span class="chip pop">AWS Lambda</span><span class="chip pop">Modal</span><span class="chip pop">SQLite</span></div></div>
     <div class="skill glass rv d2"><h3>AI / ML</h3><div class="ja" data-ja="機械学習" data-en="Machine learning">機械学習</div>
       <div class="chips"><span class="chip pop">PyTorch</span><span class="chip pop">Transformer</span><span class="chip pop">RAG</span><span class="chip pop">FAISS</span><span class="chip pop" data-ja="機械学習・深層学習（大学で履修）" data-en="ML / DL coursework">機械学習・深層学習（大学で履修）</span></div></div>
   </div>
   <div class="now glass rv" style="margin-top:20px">
-    <div><b>NOW</b><span data-ja="ZEN大学で機械学習・深層学習を学習中" data-en="Studying ML &amp; deep learning at ZEN University">ZEN大学で機械学習・深層学習を学習中</span></div>
-    <div><b>BUILDING</b><span data-ja="コトシロ（Chrome拡張）の開発" data-en="Building Kotoshiro (Chrome extension)">コトシロ（Chrome拡張）の開発</span></div>
-    <div><b>GOAL</b><span data-ja="AI・ソフトウェアエンジニアとして、リモート／海外で働くこと" data-en="Work as an AI / software engineer, remotely or abroad">AI・ソフトウェアエンジニアとして、リモート／海外で働くこと</span></div>
+    <div><b>NOW</b><span data-ja="ZEN大学で機械学習・深層学習を学びつつ、Gemma 4 Developer Agent コンペに参加中" data-en="Studying ML &amp; deep learning at ZEN University, and taking part in the Gemma 4 Developer Agent competition on Kaggle">ZEN大学で機械学習・深層学習を学びつつ、Gemma 4 Developer Agent コンペに参加中</span></div>
+    <div><b>BUILDING</b><span data-ja="カンペのiOS版（TestFlight）と、コトシロ（Chrome拡張）の開発" data-en="Building the Kanpe iOS app (TestFlight) and Kotoshiro (Chrome extension)">カンペのiOS版（TestFlight）と、コトシロ（Chrome拡張）の開発</span></div>
+    <div><b>GOAL</b><span data-ja="AI・ソフトウェアエンジニアとして、日本国内でも海外でも働くこと" data-en="Work as an AI / software engineer, in Japan or anywhere in the world">AI・ソフトウェアエンジニアとして、日本国内でも海外でも働くこと</span></div>
   </div>
 </div></section>
 
@@ -163,6 +185,6 @@
 </div></section>
 
 <footer><span class="t">⛩️</span>© 2026 Kohei Matsunobe · Yamaguchi, Japan</footer>
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
