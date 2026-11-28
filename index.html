@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div id="progress"></div>
@@ -90,8 +90,17 @@
       <div class="links"><a href="https://dskkpufugmlal.cloudfront.net" target="_blank" rel="noopener" data-ja="Web版を開く" data-en="Open the web app">Web版を開く</a></div>
     </article>
 
-    <article class="card glass wide rv d1">
-      <div class="idx"><span>02 / MACHINE LEARNING</span><span class="badge" data-ja="公開中" data-en="PUBLISHED">公開中</span></div>
+        <article class="card glass hero-card rv d1">
+      <div class="idx"><span>02 / PHYSICAL AI</span><span class="badge" data-ja="ベータ公開" data-en="BETA">ベータ公開</span></div>
+      <h3>からくり（Karakuri）</h3>
+      <div class="sub" data-ja="フィジカルAIのためのプラットフォーム" data-en="A platform for physical AI">フィジカルAIのためのプラットフォーム</div>
+      <p data-ja="フィジカルAIの拠点です。ロボットのモデル、データセット、制御コード、シミュレーション、ハードウェアを1つのリポジトリでまとめてバージョン管理し、ロボットを作るすべての人と共有できます。Web版をベータ公開中です。" data-en="The home for physical AI. Version a robot's models, datasets, control code, simulation and hardware together, in one repository, and share it with everyone building robots. The web app is live in beta.">フィジカルAIの拠点です。ロボットのモデル、データセット、制御コード、シミュレーション、ハードウェアを1つのリポジトリでまとめてバージョン管理し、ロボットを作るすべての人と共有できます。Web版をベータ公開中です。</p>
+      <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Vercel</span></div>
+      <div class="links"><a href="https://koheip-karakuri.vercel.app" target="_blank" rel="noopener" data-ja="Web版を開く" data-en="Open the web app">Web版を開く</a></div>
+    </article>
+
+<article class="card glass wide rv d1">
+      <div class="idx"><span>03 / MACHINE LEARNING</span><span class="badge" data-ja="公開中" data-en="PUBLISHED">公開中</span></div>
       <h3>mini-gpt-ja</h3>
       <div class="sub" data-ja="ゼロから実装した日本語ミニGPT" data-en="A Japanese mini GPT, built from scratch">ゼロから実装した日本語ミニGPT</div>
       <p data-ja="PyTorchだけで実装した、約90万パラメータの日本語 Decoder-only Transformer。文字単位トークナイザー、Causal Self-Attention、会話チューニングまで自分で書きました。ブラウザ上のデモで会話できます。" data-en="A ~0.9M-parameter Japanese decoder-only Transformer implemented in plain PyTorch — character-level tokenizer, causal self-attention and conversational tuning, all written myself. You can chat with it in the browser demo.">PyTorchだけで実装した、約90万パラメータの日本語 Decoder-only Transformer。文字単位トークナイザー、Causal Self-Attention、会話チューニングまで自分で書きました。ブラウザ上のデモで会話できます。</p>
@@ -100,7 +109,7 @@
     </article>
 
     <article class="card glass wide rv d2">
-      <div class="idx"><span>03 / MOBILE</span><span class="badge" data-ja="App Store 公開中" data-en="ON THE APP STORE">App Store 公開中</span></div>
+      <div class="idx"><span>04 / MOBILE</span><span class="badge" data-ja="App Store 公開中" data-en="ON THE APP STORE">App Store 公開中</span></div>
       <h3>カミめぐ</h3>
       <div class="sub" data-ja="御朱印帳アプリ（iOS）" data-en="Goshuin (shrine stamp) book app — iOS">御朱印帳アプリ（iOS）</div>
       <p data-ja="神社の御朱印を記録・見返せるiOSアプリ。1.1.0 で、おともの神さまが神社を紹介してくれる機能が加わりました。紹介文は API Gateway → Lambda → Gemini の構成で生成されます。" data-en="An iOS app to record and revisit shrine goshuin stamps. Version 1.1.0 adds AI shrine introductions from a companion deity, generated through API Gateway → Lambda → Gemini.">神社の御朱印を記録・見返せるiOSアプリ。1.1.0 で、おともの神さまが神社を紹介してくれる機能が加わりました。紹介文は API Gateway → Lambda → Gemini の構成で生成されます。</p>
@@ -109,7 +118,7 @@
     </article>
 
     <article class="card glass wide rv">
-      <div class="idx"><span>04 / SECURITY</span><span class="badge" data-ja="公開中" data-en="OPEN SOURCE">公開中</span></div>
+      <div class="idx"><span>05 / SECURITY</span><span class="badge" data-ja="公開中" data-en="OPEN SOURCE">公開中</span></div>
       <h3>kagi（鍵）</h3>
       <div class="sub" data-ja="AIエージェント向けのシークレットブローカー" data-en="A secret broker for AI agents">AIエージェント向けのシークレットブローカー</div>
       <p data-ja="AIエージェントに本物のAPIキーを持たせないためのブローカーです。エージェントは短命なトークンと証明書だけを持ち、本物のキーは通信時にブローカーが注入します。Goの標準ライブラリのみで実装しています。" data-en="A broker that keeps real API keys away from AI agents. The agent holds only a short-lived token and a certificate; the broker injects the real key when talking to the upstream API. Implemented in the Go standard library only.">AIエージェントに本物のAPIキーを持たせないためのブローカーです。エージェントは短命なトークンと証明書だけを持ち、本物のキーは通信時にブローカーが注入します。Goの標準ライブラリのみで実装しています。</p>
@@ -118,7 +127,7 @@
     </article>
 
     <article class="card glass wide rv d1">
-      <div class="idx"><span>05 / WEB APP</span><span class="badge" data-ja="公開中" data-en="LIVE">公開中</span></div>
+      <div class="idx"><span>06 / WEB APP</span><span class="badge" data-ja="公開中" data-en="LIVE">公開中</span></div>
       <h3>ヒフミ</h3>
       <div class="sub" data-ja="Excel集計レポートの自動化Webアプリ" data-en="Excel aggregation &amp; report automation web app">Excel集計レポートの自動化Webアプリ</div>
       <p data-ja="Excelの集計とレポート作成を自動化するサーバーサイドのWebアプリ。FastAPIで作り、Renderで公開しています。" data-en="A server-side web app that automates Excel aggregation and report generation. Built with FastAPI and hosted on Render.">Excelの集計とレポート作成を自動化するサーバーサイドのWebアプリ。FastAPIで作り、Renderで公開しています。</p>
@@ -127,7 +136,7 @@
     </article>
 
     <article class="card glass rv">
-      <div class="idx"><span>06 / RAG</span></div>
+      <div class="idx"><span>07 / RAG</span></div>
       <h3>rag-doc-qa</h3>
       <div class="sub" data-ja="日本語PDFに質問できるRAGチャット" data-en="Japanese PDF Q&amp;A (RAG)">日本語PDFに質問できるRAGチャット</div>
       <p data-ja="multilingual-e5 で埋め込み、FAISS で検索し、Gemini で回答を生成します。" data-en="Embeds with multilingual-e5, retrieves with FAISS, and answers with Gemini.">multilingual-e5 で埋め込み、FAISS で検索し、Gemini で回答を生成します。</p>
@@ -136,7 +145,7 @@
     </article>
 
     <article class="card glass rv d1">
-      <div class="idx"><span>07 / EXTENSION</span><span class="badge wip" data-ja="開発中" data-en="IN PROGRESS">開発中</span></div>
+      <div class="idx"><span>08 / EXTENSION</span><span class="badge wip" data-ja="開発中" data-en="IN PROGRESS">開発中</span></div>
       <h3>コトシロ</h3>
       <div class="sub" data-ja="LinkedIn プロフィール翻訳 Chrome拡張" data-en="LinkedIn profile translation — Chrome extension">LinkedIn プロフィール翻訳 Chrome拡張</div>
       <p data-ja="LinkedInのプロフィールを翻訳するChrome拡張機能を開発中です。" data-en="A Chrome extension that translates LinkedIn profiles — currently under development.">LinkedInのプロフィールを翻訳するChrome拡張機能を開発中です。</p>
@@ -144,7 +153,7 @@
     </article>
 
     <article class="card glass rv d2">
-      <div class="idx"><span>08 / COMPETITION</span></div>
+      <div class="idx"><span>09 / COMPETITION</span></div>
       <h3>Kaggle</h3>
       <div class="sub" data-ja="Gemma 4 Developer Agent コンペ" data-en="Gemma 4 Developer Agent competition">Gemma 4 Developer Agent コンペ</div>
       <p data-ja="Google の Gemma 4 Developer Agent コンペに参加しています。コーディングエージェントの設計、pytest で採点する段階的な評価パイプライン、Gemma 4 の QLoRA ファインチューニングなどに取り組んでいます。" data-en="I'm taking part in Google's Gemma 4 Developer Agent competition. The work covers coding-agent design, a staged evaluation pipeline scored with pytest, and QLoRA fine-tuning of Gemma 4.">Google の Gemma 4 Developer Agent コンペに参加しています。コーディングエージェントの設計、pytest で採点する段階的な評価パイプライン、Gemma 4 の QLoRA ファインチューニングなどに取り組んでいます。</p>
@@ -185,6 +194,6 @@
 </div></section>
 
 <footer><span class="t">⛩️</span>© 2026 Kohei Matsunobe · Yamaguchi, Japan</footer>
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>
