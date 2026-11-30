@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div id="progress"></div>
@@ -24,6 +24,7 @@
   <ul>
     <li><a href="#about" data-ja="自己紹介" data-en="About">自己紹介</a></li>
     <li><a href="#projects" data-ja="作品" data-en="Projects">作品</a></li>
+    <li><a href="#publications" data-ja="著書" data-en="Book">著書</a></li>
     <li><a href="#skills" data-ja="スキル" data-en="Skills">スキル</a></li>
     <li><a href="#contact" data-ja="リンク" data-en="Contact">リンク</a></li>
   </ul>
@@ -79,15 +80,15 @@
   <div class="projects">
 
     <article class="card glass hero-card rv">
-      <div class="idx"><span>01 / CONVERSATION</span><span class="badge wip" data-ja="Web公開 · TestFlight" data-en="WEB LIVE · TESTFLIGHT">Web公開 · TestFlight</span></div>
+      <div class="idx"><span>01 / CONVERSATION</span><span class="badge" data-ja="App Store 公開中" data-en="ON THE APP STORE">App Store 公開中</span></div>
       <h3>カンペ</h3>
       <div class="sub" data-ja="会話の途中で、次の一言の返答案を出すアシスト" data-en="A conversation assistant that suggests your next reply">会話の途中で、次の一言の返答案を出すアシスト</div>
-      <p data-ja="会話をその場で文字にし、Gemini が返答案を3つ出すWebアプリです。対面でもWeb会議でも使え、話の流れに合わせて要約を更新し、終わったら要点と宿題をまとめます。Web版は公開中。iOS版は開発中（TestFlight）です。" data-en="A Gemini-based web app that transcribes a conversation as it happens and suggests three reply options. It works in person or on a video call, updates a running summary, and wraps up with key points and follow-ups. The web app is live; the iOS app is in development (TestFlight).">会話をその場で文字にし、Gemini が返答案を3つ出すWebアプリです。対面でもWeb会議でも使え、話の流れに合わせて要約を更新し、終わったら要点と宿題をまとめます。Web版は公開中。iOS版は開発中（TestFlight）です。</p>
+      <p data-ja="会話をその場で文字にし、Gemini が次の一言の返答案を3つ出す会話アシストです。対面でもWeb会議でも使え、話の流れに合わせて要約を更新し、終わったら要点と宿題をまとめます。Web版に加え、iOS 1.0 を App Store で公開しています。有料プランとして、プラスとプロがあります。" data-en="A Gemini-based conversation assist app that transcribes a conversation as it happens and suggests three reply options for what to say next. It works in person or on a video call, updates a running summary, and wraps up with key points and follow-ups. The web app is live, and iOS 1.0 is on the App Store. Paid plans, Plus and Pro, are available.">会話をその場で文字にし、Gemini が次の一言の返答案を3つ出す会話アシストです。対面でもWeb会議でも使え、話の流れに合わせて要約を更新し、終わったら要点と宿題をまとめます。Web版に加え、iOS 1.0 を App Store で公開しています。有料プランとして、プラスとプロがあります。</p>
       <a class="card-shot" href="https://dskkpufugmlal.cloudfront.net" target="_blank" rel="noopener">
         <img src="img/kanpe-live-desktop.png" width="1400" height="900" alt="カンペのWeb画面。会話、返答案、使い方の案内が表示されている。">
       </a>
       <div class="chips"><span class="chip">Gemini</span><span class="chip">Web</span><span class="chip">iOS</span><span class="chip">AWS CloudFront</span></div>
-      <div class="links"><a href="https://dskkpufugmlal.cloudfront.net" target="_blank" rel="noopener" data-ja="Web版を開く" data-en="Open the web app">Web版を開く</a></div>
+      <div class="links"><a href="https://dskkpufugmlal.cloudfront.net" target="_blank" rel="noopener" data-ja="Web版を開く" data-en="Open the web app">Web版を開く</a><a href="https://apps.apple.com/app/id6839653712" target="_blank" rel="noopener">App Store</a></div>
     </article>
 
         <article class="card glass hero-card rv d1">
@@ -164,8 +165,21 @@
   </div>
 </div></section>
 
+
+<section id="publications"><div class="wrap">
+  <div class="sec-head rv"><div class="sec-no">03</div><h2 data-ja="著書<small>Publications</small>" data-en="Publications<small>著書</small>">著書<small>Publications</small></h2></div>
+  <article class="card glass wide rv pub-card">
+    <div class="idx"><span>BOOK / KINDLE</span><span class="badge" data-ja="刊行" data-en="PUBLISHED">刊行</span></div>
+    <h3 data-ja="機械学習の実践入門 ― 直感・数式・最小Python実装・実務の落とし穴" data-en="A Practical Introduction to Machine Learning">機械学習の実践入門 ― 直感・数式・最小Python実装・実務の落とし穴</h3>
+    <div class="sub" data-ja="著書（日本語）・Amazon Kindle・2026年11月29日刊行" data-en="A book written in Japanese · Amazon Kindle · published 29 November 2026">著書（日本語）・Amazon Kindle・2026年11月29日刊行</div>
+    <p data-ja="機械学習を「直感 → 数式の意味 → 最小Python実装 → 実務の落とし穴」の順で解説する実践入門書です。英語タイトルは A Practical Introduction to Machine Learning です。ペーパーバック版もあります。" data-en="A practical introduction to machine learning, written in Japanese, walking from intuition to the meaning of the math, a minimal Python implementation, and real-world pitfalls. A paperback edition is also available.">機械学習を「直感 → 数式の意味 → 最小Python実装 → 実務の落とし穴」の順で解説する実践入門書です。英語タイトルは A Practical Introduction to Machine Learning です。ペーパーバック版もあります。</p>
+    <div class="chips"><span class="chip">Amazon Kindle</span><span class="chip" data-ja="ペーパーバック版あり" data-en="Paperback also available">ペーパーバック版あり</span></div>
+    <div class="links"><a href="https://www.amazon.co.jp/dp/B0HR63C213" target="_blank" rel="noopener" data-ja="Amazonで見る" data-en="View on Amazon">Amazonで見る</a></div>
+  </article>
+</div></section>
+
 <section id="skills"><div class="wrap">
-  <div class="sec-head rv"><div class="sec-no">03</div><h2 data-ja="スキル<small>Skills</small>" data-en="Skills<small>スキル</small>">スキル<small>Skills</small></h2></div>
+  <div class="sec-head rv"><div class="sec-no">04</div><h2 data-ja="スキル<small>Skills</small>" data-en="Skills<small>スキル</small>">スキル<small>Skills</small></h2></div>
   <div class="skills">
     <div class="skill glass rv"><h3>Languages</h3><div class="ja" data-ja="言語" data-en="Programming languages">言語</div>
       <div class="chips"><span class="chip pop">Python</span><span class="chip pop">TypeScript</span><span class="chip pop">JavaScript</span><span class="chip pop">Go</span><span class="chip pop">Java</span><span class="chip pop">SQL</span><span class="chip pop">Solidity</span><span class="chip pop">HTML / CSS</span></div></div>
@@ -176,13 +190,13 @@
   </div>
   <div class="now glass rv" style="margin-top:20px">
     <div><b>NOW</b><span data-ja="ZEN大学で機械学習・深層学習を学びつつ、Gemma 4 Developer Agent コンペに参加中" data-en="Studying ML &amp; deep learning at ZEN University, and taking part in the Gemma 4 Developer Agent competition on Kaggle">ZEN大学で機械学習・深層学習を学びつつ、Gemma 4 Developer Agent コンペに参加中</span></div>
-    <div><b>BUILDING</b><span data-ja="カンペのiOS版（TestFlight）と、コトシロ（Chrome拡張）の開発" data-en="Building the Kanpe iOS app (TestFlight) and Kotoshiro (Chrome extension)">カンペのiOS版（TestFlight）と、コトシロ（Chrome拡張）の開発</span></div>
+    <div><b>BUILDING</b><span data-ja="コトシロ（Chrome拡張）の開発" data-en="Building Kotoshiro (Chrome extension)">コトシロ（Chrome拡張）の開発</span></div>
     <div><b>GOAL</b><span data-ja="AI・ソフトウェアエンジニアとして、日本国内でも海外でも働くこと" data-en="Work as an AI / software engineer, in Japan or anywhere in the world">AI・ソフトウェアエンジニアとして、日本国内でも海外でも働くこと</span></div>
   </div>
 </div></section>
 
 <section id="contact"><div class="wrap">
-  <div class="sec-head rv"><div class="sec-no">04</div><h2 data-ja="リンク<small>Contact</small>" data-en="Contact<small>リンク</small>">リンク<small>Contact</small></h2></div>
+  <div class="sec-head rv"><div class="sec-no">05</div><h2 data-ja="リンク<small>Contact</small>" data-en="Contact<small>リンク</small>">リンク<small>Contact</small></h2></div>
   <div class="contact glass rv">
     <p data-ja="お仕事やインターンのご相談、コンペ・開発の交流など、お気軽にご連絡ください。連絡はLinkedInが確実です。" data-en="Happy to talk about work, internships, competitions or building things together. LinkedIn is the most reliable way to reach me.">お仕事やインターンのご相談、コンペ・開発の交流など、お気軽にご連絡ください。連絡はLinkedInが確実です。</p>
     <div class="socials">
@@ -194,6 +208,6 @@
 </div></section>
 
 <footer><span class="t">⛩️</span>© 2026 Kohei Matsunobe · Yamaguchi, Japan</footer>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>

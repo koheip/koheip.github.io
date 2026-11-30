@@ -160,3 +160,10 @@ footer .t{font-size:22px;display:block;margin-bottom:8px}
 }
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.torii path,.torii rect{stroke-dashoffset:0;fill:none}}
+
+/* publications */
+.pub-card{max-width:100%}
+.pub-card h3{font-size:clamp(20px,3.2vw,28px);line-height:1.45}
+@media(max-width:900px){
+  .pub-card h3{font-size:22px}
+}
