@@ -167,3 +167,14 @@ footer .t{font-size:22px;display:block;margin-bottom:8px}
 @media(max-width:900px){
   .pub-card h3{font-size:22px}
 }
+
+/* group headings, articles, extra socials */
+.projects .grp{grid-column:1/-1;font-family:var(--serif);font-size:22px;letter-spacing:.06em;margin:18px 0 -4px;padding-bottom:10px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:14px}
+.projects .grp:first-child{margin-top:0}
+.projects .grp small{font:500 11px var(--mono);letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.articles{list-style:none;margin:6px 0 20px;padding:0;display:grid;gap:10px}
+.articles li{display:flex;gap:12px;align-items:baseline;font-size:14px;line-height:1.6}
+.articles .src{font:600 10px var(--mono);letter-spacing:.12em;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);flex:none}
+.articles a{color:var(--text);border-bottom:1px solid transparent;transition:.2s}
+.articles a:hover{color:var(--vermilion-2);border-color:var(--vermilion-2)}
+.soc-ic{display:inline-grid;place-items:center;width:22px;height:22px;font:700 13px var(--mono);border:1px solid currentColor;border-radius:6px}
