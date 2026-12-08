@@ -178,3 +178,10 @@ footer .t{font-size:22px;display:block;margin-bottom:8px}
 .articles a{color:var(--text);border-bottom:1px solid transparent;transition:.2s}
 .articles a:hover{color:var(--vermilion-2);border-color:var(--vermilion-2)}
 .soc-ic{display:inline-grid;place-items:center;width:22px;height:22px;font:700 13px var(--mono);border:1px solid currentColor;border-radius:6px}
+
+/* competition highlights (Gemma 4 card) */
+.hl{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.hl li{position:relative;padding-left:16px;font-size:14px;line-height:1.7;color:var(--muted)}
+.hl li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--vermilion)}
+.hl b{color:var(--text);font-weight:600}
+@media(max-width:900px){.hl{grid-template-columns:1fr}}
